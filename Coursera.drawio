@@ -4,35 +4,35 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oeLHdtE7Zey1WaUDFm-G-1" target="oeLHdtE7Zey1WaUDFm-G-2">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="oeLHdtE7Zey1WaUDFm-G-1" target="oeLHdtE7Zey1WaUDFm-G-2" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-1" value="Start" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-1" value="Start" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="310" y="80" width="150" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oeLHdtE7Zey1WaUDFm-G-2" target="oeLHdtE7Zey1WaUDFm-G-4">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="oeLHdtE7Zey1WaUDFm-G-2" target="oeLHdtE7Zey1WaUDFm-G-4" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-6" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oeLHdtE7Zey1WaUDFm-G-5">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-6" value="No" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="oeLHdtE7Zey1WaUDFm-G-5" vertex="1" connectable="0">
           <mxGeometry x="0.0667" y="2" relative="1" as="geometry">
-            <mxPoint as="offset" />
+            <mxPoint x="-12" y="2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="oeLHdtE7Zey1WaUDFm-G-2" target="oeLHdtE7Zey1WaUDFm-G-7">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="oeLHdtE7Zey1WaUDFm-G-2" target="oeLHdtE7Zey1WaUDFm-G-7" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-9" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oeLHdtE7Zey1WaUDFm-G-8">
-          <mxGeometry x="-0.0222" relative="1" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="rX5x-gRYJ1jKSdm7gOp8-1" value="Yes" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="oeLHdtE7Zey1WaUDFm-G-8">
+          <mxGeometry y="2" relative="1" as="geometry">
+            <mxPoint x="-2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-2" value="Decision" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-2" value="Decision" style="rhombus;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="345" y="285" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-4" value="Process if the answer is no" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-4" value="Process if the answer is no" style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="485" y="295" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="oeLHdtE7Zey1WaUDFm-G-7" value="Process if the answer is yes." style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="oeLHdtE7Zey1WaUDFm-G-7" value="Process if the answer is yes." style="whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="325" y="455" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
